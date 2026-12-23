@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "affinity": {
+      "command": "C:\\Program Files\\nodejs\\node.exe",
+      "args": [
+        "C:\\Users\\condr\\.local\\share\\affinity-mcp-bridge\\bridge.mjs"
+      ],
+      "env": {
+        "AFFINITY_MCP_HOST": "::1",
+        "AFFINITY_MCP_PORT": "6767",
+        "AFFINITY_PROTOCOL_VERSION": "2025-11-25"
+      }
+    }
+  }
+}
